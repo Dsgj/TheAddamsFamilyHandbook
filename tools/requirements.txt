@@ -1,8 +1,8 @@
 # Python deps for the offline data pipeline in tools/ (not part of the app runtime), pinned to the
 # versions used by the pipeline (audit TT2-11). Review generated data before committing a rerun.
 # python -m venv .venv && .venv/Scripts/pip install -r tools/requirements.txt
-opencv-python==5.0.0.93
-numpy==2.5.4
+opencv-python==5.1.0.95
+numpy==2.5.5
 pillow==13.0.0
 pytesseract==0.3.13
-markdown==3.11.2
+markdown==3.11.4
